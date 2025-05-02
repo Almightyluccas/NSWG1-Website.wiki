@@ -1,4 +1,10 @@
-Selections And Training Documentation
+# NAVSPECWARGRU1 UNIT DOCUMENTATION LIBRARY
+
+Distribution Policy: anything in this library is **not for redistribution**
+
+
+
+## Selections And Training Documentation
 
 [S&T Handbook](https://docs.google.com/document/d/1Op_vv7O6rhl7S7UP2qreFHxw6g6I3tNJhJBGakxW9Yc/edit?usp=sharing)
 
