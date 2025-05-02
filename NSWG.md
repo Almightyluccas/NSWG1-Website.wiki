@@ -12,5 +12,9 @@ Distribution Policy: anything in this library is **not for redistribution**
 
 ## Green Team Documentation
 
-[Green Team Handbook](https://docs.google.com/document/d/1Djwz9GPX1my6s30DWczdKFpumA_QIO-Pwc5r7QgQVcw/edit?usp=sharing)=
+[Green Team Handbook](https://docs.google.com/document/d/1Djwz9GPX1my6s30DWczdKFpumA_QIO-Pwc5r7QgQVcw/edit?usp=sharing)
+
+[Green Team Progression Sheet](https://docs.google.com/spreadsheets/d/1BJ_IMkkOCU1zc_I6JfaUP_J8L1LKcSqtxy1HVYJ7iOI/edit?usp=sharing)
+
+
 
