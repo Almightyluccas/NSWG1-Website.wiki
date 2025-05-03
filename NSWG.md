@@ -39,6 +39,10 @@ Distribution Policy: anything in this library is **not for redistribution**
 
 [S&T Training Plan](https://docs.google.com/document/d/1qXI-5prXhEFRjmbYVeO11Jnb6OOy3A4NrC6I1ABg_Zg/edit?usp=sharing)
 
+[Phase 1 Slides](https://docs.google.com/presentation/d/1EeIp_DmDi5KzsfJpaqJyo_CFhCtdngfzpNe1tu8Pp6I/edit?usp=sharing)
+
+[Phase 2 Slides](https://docs.google.com/presentation/d/12rrpjpXzvoO9Cz3OiDsu4QjUDM18Q95WeWxbWcmDGxU/edit?usp=sharing)
+
 ### Green Team Documentation
 
 [Green Team Handbook](https://docs.google.com/document/d/1Djwz9GPX1my6s30DWczdKFpumA_QIO-Pwc5r7QgQVcw/edit?usp=sharing)
